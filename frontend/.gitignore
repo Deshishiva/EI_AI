@@ -1,49 +1,16 @@
-# Logs
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
 
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
+# Uploads
+backend/uploads/
 
 # Node
-
 node_modules/
 dist/
 dist-ssr/
-*.local
 
-# Python
-
-venv/
-**pycache**/
-*.pyc
-*.pyo
-*.pyd
-
-# Environment Variables
-
-.env
-
-# Uploaded Files
-
-backend/uploads/
-
-# Editor directories and files
-
-.vscode/*
-!.vscode/extensions.json
-.idea/
-.DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
-
-# OS files
-
-Thumbs.db
-Desktop.ini
+# Logs
+*.log
